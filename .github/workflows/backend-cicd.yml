@@ -70,7 +70,7 @@ jobs:
             ]}')
 
           COMMAND_ID=$(aws ssm send-command \
-            --targets "Key=tag:App,Values=white" \
+            --targets "Key=tag:Project,Values=white" \
             --document-name "AWS-RunShellScript" \
             --parameters "$COMMANDS" \
             --comment "Deploy White backend $IMAGE_TAG" \
